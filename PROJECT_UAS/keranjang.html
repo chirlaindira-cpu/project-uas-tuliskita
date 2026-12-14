@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keranjang - TulisKita</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="keranjang">
+<!-- Header dan menu navigasi -->
+<header>
+  <h1><span>Tulis</span>Kita</h1>
+  <nav aria-label="Menu utama">
+    <a href="index.html">Beranda</a>
+    <a href="katalog.html">Katalog</a>
+    <a href="keranjang.html" class="aktif">Keranjang</a>
+    <a href="riwayat.html">Riwayat</a>
+  </nav>
+</header>
+<!-- Konten utama halaman -->
+<main>
+<h2>Keranjang Belanja</h2>
+<div id="notif" class="notif" role="status"></div>
+
+<section class="panel">
+  <h3>Barang di keranjang</h3>
+  <div class="tabel-wrap">
+    <table>
+      <thead>
+        <tr><th>Barang</th><th class="kanan">Harga</th><th class="kanan">Jumlah</th><th class="kanan">Subtotal</th><th>Aksi</th></tr>
+      </thead>
+      <tbody id="tabelKeranjang"></tbody>
+    </table>
+  </div>
+  <p class="total">Total: <span id="totalBayar">Rp 0</span></p>
+  <button id="btnKosongkan" type="button" class="merah">Kosongkan keranjang</button>
+</section>
+
+<section class="panel">
+  <h3>Data pemesan</h3>
+  <form id="formCheckout" novalidate>
+    <div><label for="nama">Nama lengkap</label><input id="nama" name="nama" type="text" autocomplete="name"><div class="pesan-error"></div></div>
+    <div><label for="hp">Nomor HP</label><input id="hp" name="hp" type="tel" placeholder="08xxxxxxxxxx"><div class="pesan-error"></div></div>
+    <div><label for="metode">Metode pembayaran</label>
+      <select id="metode" name="metode">
+        <option value="">Pilih metode</option>
+        <option>Transfer Bank</option>
+        <option>QRIS</option>
+        <option>Bayar di Tempat (COD)</option>
+      </select><div class="pesan-error"></div></div>
+    <div id="kolomBank" style="display:none"><label for="bank">Pilih bank</label>
+      <select id="bank" name="bank">
+        <option value="">Pilih bank</option>
+        <option>BCA</option>
+        <option>BRI</option>
+        <option>Mandiri</option>
+        <option>BNI</option>
+      </select><div class="pesan-error"></div></div>
+    <div class="penuh"><label for="alamat">Alamat pengiriman</label><textarea id="alamat" name="alamat" rows="3"></textarea><div class="pesan-error"></div></div>
+    <div class="penuh"><button class="kuning" type="submit">Checkout</button></div>
+  </form>
+</section>
+
+<section class="panel" id="panelBayar" style="display:none" aria-live="polite"></section>
+</main>
+<footer class="footer-situs">
+  <small>&copy; 2026 TulisKita - Toko Alat Tulis</small>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="qrcode.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

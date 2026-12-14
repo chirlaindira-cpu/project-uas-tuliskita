@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katalog - Toko Alat Tulis</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="katalog">
+<!-- Header dan menu navigasi -->
+<header>
+  <h1><span>Tulis</span>Kita</h1>
+  <nav aria-label="Menu utama">
+    <a href="index.html">Beranda</a>
+    <a href="katalog.html" class="aktif">Katalog</a>
+    <a href="keranjang.html">Keranjang</a>
+    <a href="riwayat.html">Riwayat</a>
+  </nav>
+</header>
+<!-- Konten utama halaman -->
+<main>
+<h2>Katalog Barang</h2>
+<div id="notif" class="notif" role="status"></div>
+<section class="panel">
+  <div class="toolbar">
+    <input id="cariKatalog" type="search" placeholder="Cari nama barang" aria-label="Cari barang">
+    <select id="filterKategori" aria-label="Filter kategori"><option value="">Semua kategori</option></select>
+  </div>
+</section>
+<section id="gridKatalog" class="katalog" aria-label="Daftar barang"></section>
+</main>
+<footer class="footer-situs">
+  <small>&copy; 2026 TulisKita - Toko Alat Tulis</small>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

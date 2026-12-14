@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda - Toko Alat Tulis</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="beranda">
+
+<!-- Header dan menu navigasi -->
+<header>
+  <h1><span>Tulis</span>Kita</h1>
+  <nav aria-label="Menu utama">
+    <a href="index.html" class="aktif">Beranda</a>
+    <a href="katalog.html">Katalog</a>
+    <a href="keranjang.html">Keranjang</a>
+    <a href="riwayat.html">Riwayat</a>
+  </nav>
+</header>
+
+<!-- Konten utama halaman -->
+<main>
+
+<!-- Bagian pembuka: judul besar dan tombol utama -->
+<section class="hero" aria-label="Sambutan toko">
+  <div class="hero-kotak">
+    <p class="hero-kecil">Toko Alat Tulis Online</p>
+    <h2>Semua alat tulismu ada di sini!</h2>
+    <p id="infoToko"></p>
+    <div class="aksi-cepat">
+      <a class="tombol kuning" href="katalog.html">Mulai belanja</a>
+      <a class="tombol putih" href="keranjang.html">Lihat keranjang</a>
+    </div>
+  </div>
+</section>
+
+<!-- Teks berjalan (hiasan) -->
+<div class="teks-jalan" aria-hidden="true">
+  <div class="jalur"><span>Pulpen &amp; Pensil &amp; Buku &amp; Kertas &amp; Alat Gambar &amp; Perlengkapan &amp; Pulpen &amp; Pensil &amp; Buku &amp; Kertas &amp; Alat Gambar &amp; Perlengkapan &amp; Pulpen &amp; Pensil &amp; Buku &amp; Kertas &amp; Alat Gambar &amp; Perlengkapan &amp; Pulpen &amp; Pensil &amp; Buku &amp; Kertas &amp; Alat Gambar &amp; Perlengkapan &amp; </span><span>Pulpen &amp; Pensil &amp; Buku &amp; Kertas &amp; Alat Gambar &amp; Perlengkapan &amp; Pulpen &amp; Pensil &amp; Buku &amp; Kertas &amp; Alat Gambar &amp; Perlengkapan &amp; Pulpen &amp; Pensil &amp; Buku &amp; Kertas &amp; Alat Gambar &amp; Perlengkapan &amp; Pulpen &amp; Pensil &amp; Buku &amp; Kertas &amp; Alat Gambar &amp; Perlengkapan &amp; </span></div>
+</div>
+
+<section class="panel" aria-label="Kategori barang">
+  <div class="kategori-grid" id="kategoriToko"></div>
+</section>
+
+<section class="panel">
+  <div class="judul-seksi"><h3>Stok Terbatas</h3><a href="katalog.html">Lihat semua</a></div>
+  <div id="stokTerbatas"></div>
+</section>
+
+<section class="panel">
+  <div class="judul-seksi"><h3>Produk Terlaris</h3><a href="katalog.html">Lihat semua</a></div>
+  <div class="baris-geser" id="terlaris"></div>
+</section>
+
+<section class="panel" aria-label="Keunggulan toko">
+  <div class="judul-seksi"><h3>Kenapa belanja di TulisKita?</h3></div>
+  <div class="keunggulan">
+    <div class="poin"><span class="poin-ikon" aria-hidden="true">📦</span><strong>Stok terlihat langsung</strong><p>Cek ketersediaan setiap barang sebelum dimasukkan ke keranjang.</p></div>
+    <div class="poin"><span class="poin-ikon" aria-hidden="true">💳</span><strong>Bayar dengan mudah</strong><p>Pilih transfer bank, QRIS, atau bayar di tempat (COD).</p></div>
+    <div class="poin"><span class="poin-ikon" aria-hidden="true">↩️</span><strong>Pesanan bisa dibatalkan</strong><p>Batalkan pesanan kapan saja dan stok barang otomatis kembali.</p></div>
+  </div>
+</section>
+
+<section class="banner">
+  <div>
+    <h3>Perlengkapan sekolah dan kantor lengkap</h3>
+    <p>Pulpen, buku, kertas, dan banyak lagi dengan harga bersahabat.</p>
+  </div>
+  <a class="tombol kuning" href="katalog.html">Lihat katalog</a>
+</section>
+
+</main>
+
+<footer class="footer-situs">
+  <small>&copy; 2026 TulisKita - Toko Alat Tulis</small>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
